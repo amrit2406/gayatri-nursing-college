@@ -1,0 +1,1362 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gayatri Nursing College, Bhubaneswar | B.Sc. Nursing & GNM</title>
+  <meta name="description" content="Gayatri Nursing College, Bhubaneswar - Recognised by ONMRC & Affiliated to OUHS, Odisha. Offering B.Sc. Nursing and GNM programs at Sudhasadangi, Brahmansuanlo, Bhubaneswar." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Playfair Display for academic prestige -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome 6 for Medical & UI Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- AOS (Animate On Scroll) Library -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <!-- Tailwind Configuration matching Logo Palette (Crimson, Warm Gold, Royal Navy, Emerald) -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            serif: ['"Playfair Display"', 'serif'],
+          },
+          colors: {
+            brand: {
+              crimson: '#991B1B',
+              red: '#B91C1C',
+              gold: '#D97706',
+              amber: '#F59E0B',
+              cream: '#FFFDF9',
+              softGold: '#FEF3C7',
+              navy: '#1E3A8A',
+              darkNavy: '#0F172A',
+              emerald: '#047857',
+            }
+          },
+          boxShadow: {
+            'premium': '0 20px 45px -15px rgba(15, 23, 42, 0.12)',
+            'gold-glow': '0 10px 30px -5px rgba(217, 119, 6, 0.28)',
+            'crimson-glow': '0 12px 30px -5px rgba(153, 27, 27, 0.3)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom Animations & Utility Flourishes */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+    @keyframes pulseRing {
+      0% { transform: scale(0.95); opacity: 0.7; }
+      70% { transform: scale(1.25); opacity: 0; }
+      100% { transform: scale(1.25); opacity: 0; }
+    }
+    @keyframes shimmerGold {
+      0% { background-position: -200% center; }
+      100% { background-position: 200% center; }
+    }
+
+    .animate-float {
+      animation: floatSlow 5s ease-in-out infinite;
+    }
+    .animate-float-delayed {
+      animation: floatSlow 6s ease-in-out 1.5s infinite;
+    }
+
+    .gold-shimmer-text {
+      background: linear-gradient(90deg, #B45309 0%, #F59E0B 45%, #B45309 100%);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shimmerGold 4s linear infinite;
+    }
+
+    /* Subtle lotus/mandala inspired radial pattern for hero background */
+    .hero-pattern {
+      background-color: #FFFDF9;
+      background-image:
+        radial-gradient(circle at 85% 15%, rgba(245, 158, 11, 0.12) 0%, transparent 45%),
+        radial-gradient(circle at 10% 80%, rgba(153, 27, 27, 0.08) 0%, transparent 45%),
+        radial-gradient(circle at 50% 50%, rgba(30, 58, 138, 0.04) 0%, transparent 60%);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 9px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FFFDF9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #991B1B;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #7F1D1D;
+    }
+
+    /* Logo Badge Ring inspired by Gayatri Nursing College Emblem */
+    .emblem-ring {
+      background: conic-gradient(from 180deg, #047857, #F59E0B, #B91C1C, #1E3A8A, #047857);
+      padding: 2.5px;
+    }
+  </style>
+</head>
+
+<body class="bg-brand-cream text-slate-800 antialiased selection:bg-brand-crimson selection:text-white overflow-x-hidden">
+
+  <!-- ==================== 1. TOP ANNOUNCEMENT & QUICK-CONTACT BAR ==================== -->
+  <div class="bg-brand-darkNavy text-white text-xs sm:text-sm border-b border-amber-500/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-col lg:flex-row items-center justify-between gap-2">
+      <!-- Recognition & Affiliation Pill -->
+      <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2 text-center sm:text-left">
+        <span class="inline-flex items-center gap-1.5 bg-amber-500/20 text-amber-300 border border-amber-400/30 px-2.5 py-0.5 rounded-full font-semibold text-xs">
+          <span class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
+          Admissions Open 2026–27
+        </span>
+        <span class="text-slate-200 font-medium">
+          <i class="fa-solid fa-certificate text-amber-400 mr-1"></i>
+          Recognised by <strong class="text-white">ONMRC</strong> &amp; Affiliated to <strong class="text-white">OUHS, Odisha</strong>
+        </span>
+      </div>
+
+      <!-- Direct Phone & Email Links -->
+      <div class="flex flex-wrap items-center justify-center gap-4 text-slate-200">
+        <a href="tel:+919437061807" class="hover:text-amber-300 transition flex items-center gap-1.5">
+          <i class="fa-solid fa-phone text-amber-400 text-xs"></i>
+          <span>9437061807</span>
+        </a>
+        <span class="text-slate-600 hidden sm:inline">|</span>
+        <a href="tel:+917752017538" class="hover:text-amber-300 transition flex items-center gap-1.5">
+          <i class="fa-solid fa-mobile-screen-button text-amber-400 text-xs"></i>
+          <span>7752017538</span>
+        </a>
+        <span class="text-slate-600 hidden md:inline">|</span>
+        <a href="mailto:gscbbsr07@gmail.com" class="hover:text-amber-300 transition hidden md:flex items-center gap-1.5">
+          <i class="fa-solid fa-envelope text-amber-400 text-xs"></i>
+          <span>gscbbsr07@gmail.com</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 2. STICKY GLASSMORPHIC NAVIGATION BAR ==================== -->
+  <header id="navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-amber-200/60 shadow-sm transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 sm:h-24">
+        
+        <!-- College Logo + Brand Title -->
+        <a href="#home" class="flex items-center gap-3 sm:gap-4 group focus:outline-none">
+          <div class="group-hover:scale-105 transition-transform duration-300 shrink-0">
+            <div class="w-12 h-12 sm:w-16 sm:h-16 bg-white overflow-hidden flex items-center justify-center">
+              <img
+                src="logo.png"
+                alt="Gayatri Nursing College Bhubaneswar Emblem"
+                class="w-full h-full object-cover"
+                onerror="this.onerror=null; this.src='https://placehold.co/120x120/991B1B/FEF3C7?text=GNC';"
+              />
+            </div>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <h1 class="font-serif font-extrabold text-base sm:text-xl lg:text-2xl text-brand-crimson tracking-tight leading-tight">
+                GAYATRI NURSING COLLEGE
+              </h1>
+            </div>
+            <p class="text-[11px] sm:text-xs font-bold tracking-wider uppercase text-brand-navy">
+              Bhubaneswar, Odisha
+            </p>
+            <p class="hidden sm:block text-[11px] font-semibold text-amber-700 italic">
+              “Sikhya • Prasikhyan • Sadhna”
+            </p>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden xl:flex items-center gap-7 font-semibold text-sm text-slate-700">
+          <a href="#home" class="nav-link hover:text-brand-crimson transition py-2">Home</a>
+          <a href="#about" class="nav-link hover:text-brand-crimson transition py-2">About &amp; Legacy</a>
+          <a href="#programs" class="nav-link hover:text-brand-crimson transition py-2">Courses (B.Sc &amp; GNM)</a>
+          <!-- <a href="#facilities" class="nav-link hover:text-brand-crimson transition py-2">Clinical &amp; Labs</a> -->
+          <a href="#admissions" class="nav-link hover:text-brand-crimson transition py-2">Admissions</a>
+          <a href="#contact" class="nav-link hover:text-brand-crimson transition py-2">Contact</a>
+        </nav>
+
+        <!-- Action CTA + Mobile Hamburger -->
+        <div class="flex items-center gap-3">
+          <button
+            onclick="openAdmissionModal('B.Sc. Nursing')"
+            class="hidden sm:inline-flex items-center gap-2 bg-gradient-to-r from-brand-crimson to-brand-red hover:from-red-900 hover:to-brand-crimson text-white font-bold text-sm px-5 py-3 rounded-xl shadow-crimson-glow hover:shadow-lg transform hover:-translate-y-0.5 transition-all duration-200 cursor-pointer"
+          >
+            <span>Apply Now</span>
+            <i class="fa-solid fa-arrow-right text-amber-300"></i>
+          </button>
+
+          <!-- Mobile Menu Button -->
+          <button
+            id="mobile-menu-btn"
+            aria-label="Toggle Menu"
+            class="xl:hidden p-3 rounded-xl bg-amber-50 text-brand-crimson hover:bg-amber-100 border border-amber-200 transition"
+          >
+            <i id="menu-icon" class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-white border-t border-amber-100 shadow-xl">
+      <div class="px-5 pt-4 pb-6 space-y-2">
+        <a href="#home" class="mobile-nav-link block px-4 py-3 rounded-xl font-semibold text-slate-800 hover:bg-amber-50 hover:text-brand-crimson transition">Home</a>
+        <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-xl font-semibold text-slate-800 hover:bg-amber-50 hover:text-brand-crimson transition">About &amp; Legacy</a>
+        <a href="#programs" class="mobile-nav-link block px-4 py-3 rounded-xl font-semibold text-slate-800 hover:bg-amber-50 hover:text-brand-crimson transition">Courses (B.Sc. Nursing &amp; GNM)</a>
+        <a href="#facilities" class="mobile-nav-link block px-4 py-3 rounded-xl font-semibold text-slate-800 hover:bg-amber-50 hover:text-brand-crimson transition">Clinical Training &amp; Labs</a>
+        <a href="#admissions" class="mobile-nav-link block px-4 py-3 rounded-xl font-semibold text-slate-800 hover:bg-amber-50 hover:text-brand-crimson transition">Admission Process</a>
+        <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl font-semibold text-slate-800 hover:bg-amber-50 hover:text-brand-crimson transition">Location &amp; Contact</a>
+        
+        <div class="pt-3 border-t border-slate-100 flex flex-col gap-2.5">
+          <button
+            onclick="openAdmissionModal('B.Sc. Nursing')"
+            class="w-full py-3.5 rounded-xl bg-gradient-to-r from-brand-crimson to-brand-red text-white font-bold text-center shadow-md"
+          >
+            Apply for 2026–27 Admission
+          </button>
+          <a href="tel:+919437061807" class="w-full py-3 rounded-xl bg-amber-50 text-brand-navy font-bold text-center border border-amber-200">
+            <i class="fa-solid fa-phone mr-2 text-brand-crimson"></i> Call: 9437061807
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 3. HERO SECTION ==================== -->
+  <section id="home" class="relative hero-pattern pt-10 pb-20 lg:pt-16 lg:pb-28 overflow-hidden">
+    <!-- Decorative Soft Glows -->
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-amber-400/15 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-0 -left-24 w-96 h-96 bg-red-800/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        
+        <!-- Hero Left Content -->
+        <div class="lg:col-span-7 space-y-6" data-aos="fade-right" data-aos-duration="800">
+          <!-- Affiliation Trust Badge -->
+          <div class="inline-flex flex-wrap items-center gap-2 bg-white border border-amber-300/80 shadow-sm px-4 py-2 rounded-full">
+            <span class="w-2.5 h-2.5 rounded-full bg-brand-emerald"></span>
+            <span class="text-xs sm:text-sm font-bold text-brand-navy">
+              Recognised by ONMRC &amp; Affiliated to OUHS, Odisha
+            </span>
+          </div>
+
+          <!-- Motto Pill -->
+          <div class="flex items-center gap-3 text-sm sm:text-base font-extrabold tracking-widest uppercase gold-shimmer-text">
+            <span>Sikhya</span>
+            <span class="text-brand-crimson">•</span>
+            <span>Prasikhyan</span>
+            <span class="text-brand-crimson">•</span>
+            <span>Sadhna</span>
+          </div>
+
+          <!-- Main Headline -->
+          <h2 class="font-serif text-3xl sm:text-5xl lg:text-[3.35rem] font-extrabold text-slate-900 leading-[1.15]">
+            Shaping Compassionate <span class="text-brand-crimson">Healthcare Leaders</span> of Tomorrow
+          </h2>
+
+          <!-- Subtitle -->
+          <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+            Welcome to <strong class="text-slate-900">Gayatri Nursing College, Bhubaneswar</strong>—where academic excellence meets hands-on clinical mastery and dedicated patient care. Enroll in our career-defining <strong class="text-brand-navy">B.Sc. Nursing</strong> and <strong class="text-brand-navy">GNM</strong> programs.
+          </p>
+
+          <!-- Primary & Secondary CTA Buttons -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+            <button
+              onclick="openAdmissionModal('B.Sc. Nursing')"
+              class="inline-flex items-center justify-center gap-3 bg-gradient-to-r from-brand-crimson via-brand-red to-red-800 text-white font-bold text-base px-7 py-4 rounded-2xl shadow-crimson-glow hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200 cursor-pointer"
+            >
+              <span>Apply for 2026–27 Admission</span>
+              <i class="fa-solid fa-graduation-cap text-amber-300 text-lg"></i>
+            </button>
+
+            <a
+              href="#programs"
+              class="inline-flex items-center justify-center gap-2.5 bg-white hover:bg-amber-50 text-brand-navy font-bold text-base px-7 py-4 rounded-2xl border-2 border-brand-navy/15 hover:border-amber-400 shadow-sm transition-all duration-200"
+            >
+              <span>Explore Courses</span>
+              <i class="fa-solid fa-chevron-down text-brand-crimson text-sm"></i>
+            </a>
+          </div>
+
+          <!-- Key Trust Indicators -->
+          <div class="grid grid-cols-3 gap-3 sm:gap-6 pt-6 border-t border-amber-200/70">
+            <div>
+              <p class="font-serif text-2xl sm:text-3xl font-extrabold text-brand-crimson">OUHS</p>
+              <p class="text-xs sm:text-sm font-semibold text-slate-600">University Affiliated</p>
+            </div>
+            <div>
+              <p class="font-serif text-2xl sm:text-3xl font-extrabold text-brand-navy">100%</p>
+              <p class="text-xs sm:text-sm font-semibold text-slate-600">Clinical Hospital Exposure</p>
+            </div>
+            <div>
+              <p class="font-serif text-2xl sm:text-3xl font-extrabold text-amber-600">2 Courses</p>
+              <p class="text-xs sm:text-sm font-semibold text-slate-600">B.Sc. Nursing &amp; GNM</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right Visual Showcase -->
+        <div class="lg:col-span-5 relative" data-aos="fade-left" data-aos-duration="900">
+          <!-- Decorative Frame Behind Image -->
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <div class="absolute -inset-3 bg-gradient-to-tr from-brand-crimson via-amber-400 to-brand-navy rounded-[2rem] opacity-20 blur-md"></div>
+            
+            <div class="relative bg-white p-3 rounded-[2rem] shadow-premium border border-amber-200/80">
+              <div class="relative rounded-[1.5rem] overflow-hidden aspect-[4/4.5] bg-slate-100">
+                <img
+                  src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=900&q=85"
+                  alt="Nursing Students Clinical Training at Gayatri Nursing College Bhubaneswar"
+                  class="w-full h-full object-cover"
+                  onerror="this.onerror=null; this.src='https://placehold.co/800x900/1E3A8A/FFFFFF?text=Gayatri+Nursing+College';"
+                />
+                <!-- Subtle Bottom Gradient Overlay -->
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-900/20 to-transparent"></div>
+                
+                <!-- Embedded Campus Location Tag -->
+                <div class="absolute bottom-5 left-5 right-5 text-white">
+                  <div class="flex items-center gap-3 bg-white/15 backdrop-blur-md border border-white/25 rounded-2xl p-3.5">
+                    <img
+                      src="image_90b23e.jpg"
+                      alt="College Crest"
+                      class="w-12 h-12 rounded-full bg-white object-cover border-2 border-amber-300 shrink-0"
+                      onerror="this.style.display='none'"
+                    />
+                    <div>
+                      <p class="text-xs uppercase tracking-wider text-amber-300 font-bold">Bhubaneswar Campus</p>
+                      <p class="text-sm font-semibold leading-snug">Sudhasadangi, Brahmansuanlo, Pin-752102</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Card 1: ONMRC Approved -->
+            <div class="hidden sm:flex items-center gap-3 bg-white rounded-2xl p-3.5 shadow-xl border border-amber-200 absolute -top-6 -left-6 animate-float">
+              <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-xl">
+                <i class="fa-solid fa-award"></i>
+              </div>
+              <div>
+                <p class="text-xs font-bold text-slate-400 uppercase">Statutory Approval</p>
+                <p class="text-sm font-extrabold text-brand-navy">ONMRC Recognised</p>
+              </div>
+            </div>
+
+            <!-- Floating Card 2: Practical Training -->
+            <div class="hidden sm:flex items-center gap-3 bg-brand-navy text-white rounded-2xl p-3.5 shadow-xl border border-blue-700 absolute -bottom-6 -right-4 animate-float-delayed">
+              <div class="w-11 h-11 rounded-xl bg-amber-500 text-slate-950 flex items-center justify-center text-xl">
+                <i class="fa-solid fa-stethoscope"></i>
+              </div>
+              <div>
+                <p class="text-xs font-semibold text-amber-300">Hands-on Care</p>
+                <p class="text-sm font-bold">Modern Skill Labs</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. ABOUT & MOTTO PHILOSOPHY SECTION ==================== -->
+  <section id="about" class="py-20 bg-white border-y border-amber-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-red-50 text-brand-crimson font-bold text-xs uppercase tracking-widest mb-3 border border-red-200">
+          About Our Institution
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-extrabold text-slate-900 mb-4">
+          Guided by <span class="text-brand-crimson">Sikhya</span>, <span class="text-amber-600">Prasikhyan</span> &amp; <span class="text-brand-navy">Sadhna</span>
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+          Located in the serene educational belt of Sudhasadangi, Brahmansuanlo, Bhubaneswar, Gayatri Nursing College is dedicated to nurturing competent, ethical, and empathetic nursing professionals ready for national and global healthcare systems.
+        </p>
+      </div>
+
+      <!-- Three Pillars of the College Emblem Motto -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+        <!-- Pillar 1: Sikhya -->
+        <div class="bg-brand-cream rounded-3xl p-8 border border-amber-200/80 shadow-sm hover:shadow-premium transition-all duration-300 group" data-aos="fade-up" data-aos-delay="100">
+          <div class="w-14 h-14 rounded-2xl bg-red-100 text-brand-crimson flex items-center justify-center text-2xl mb-6 group-hover:bg-brand-crimson group-hover:text-white transition-colors">
+            <i class="fa-solid fa-book-medical"></i>
+          </div>
+          <div class="text-xs font-extrabold uppercase tracking-wider text-brand-crimson mb-1">Pillar I • Education</div>
+          <h3 class="font-serif text-2xl font-bold text-slate-900 mb-3">Sikhya (Knowledge)</h3>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            Comprehensive theoretical foundation aligned with Odisha University of Health Sciences (OUHS) &amp; INC guidelines, taught by experienced nursing educators and medical specialists.
+          </p>
+        </div>
+
+        <!-- Pillar 2: Prasikhyan -->
+        <div class="bg-brand-cream rounded-3xl p-8 border border-amber-200/80 shadow-sm hover:shadow-premium transition-all duration-300 group" data-aos="fade-up" data-aos-delay="200">
+          <div class="w-14 h-14 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center text-2xl mb-6 group-hover:bg-amber-500 group-hover:text-white transition-colors">
+            <i class="fa-solid fa-user-nurse"></i>
+          </div>
+          <div class="text-xs font-extrabold uppercase tracking-wider text-amber-700 mb-1">Pillar II • Training</div>
+          <h3 class="font-serif text-2xl font-bold text-slate-900 mb-3">Prasikhyan (Clinical Skill)</h3>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            Intensive clinical postings in multi-specialty hospitals, community health centers, and state-of-the-art nursing simulation laboratories across Bhubaneswar.
+          </p>
+        </div>
+
+        <!-- Pillar 3: Sadhna -->
+        <div class="bg-brand-cream rounded-3xl p-8 border border-amber-200/80 shadow-sm hover:shadow-premium transition-all duration-300 group" data-aos="fade-up" data-aos-delay="300">
+          <div class="w-14 h-14 rounded-2xl bg-blue-100 text-brand-navy flex items-center justify-center text-2xl mb-6 group-hover:bg-brand-navy group-hover:text-white transition-colors">
+            <i class="fa-solid fa-hand-holding-heart"></i>
+          </div>
+          <div class="text-xs font-extrabold uppercase tracking-wider text-brand-navy mb-1">Pillar III • Devotion</div>
+          <h3 class="font-serif text-2xl font-bold text-slate-900 mb-3">Sadhna (Compassion)</h3>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            Cultivating selfless service, patient empathy, discipline, and moral integrity—transforming students into trusted pillars of healthcare.
+          </p>
+        </div>
+      </div>
+
+      <!-- Institutional Highlights Banner -->
+      <div class="bg-gradient-to-r from-brand-navy via-blue-900 to-brand-darkNavy rounded-3xl p-8 sm:p-10 text-white shadow-xl relative overflow-hidden" data-aos="zoom-in">
+        <div class="absolute right-0 top-0 w-64 h-64 bg-amber-400/10 rounded-full blur-2xl"></div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+          <div class="lg:col-span-8 space-y-3">
+            <span class="inline-block bg-amber-400/20 text-amber-300 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+              Why Choose Gayatri Nursing College?
+            </span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold">
+              Empowering Students with Approved Degrees &amp; Placement Support
+            </h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-sm text-slate-200">
+              <div class="flex items-center gap-2.5">
+                <i class="fa-solid fa-circle-check text-amber-400"></i>
+                <span>Recognised by ONMRC, Odisha</span>
+              </div>
+              <div class="flex items-center gap-2.5">
+                <i class="fa-solid fa-circle-check text-amber-400"></i>
+                <span>Affiliated to OUHS, Bhubaneswar</span>
+              </div>
+              <div class="flex items-center gap-2.5">
+                <i class="fa-solid fa-circle-check text-amber-400"></i>
+                <span>Dedicated Hostel &amp; Transport Facilities</span>
+              </div>
+              <div class="flex items-center gap-2.5">
+                <i class="fa-solid fa-circle-check text-amber-400"></i>
+                <span>100% Career &amp; Hospital Placement Assistance</span>
+              </div>
+            </div>
+          </div>
+          <div class="lg:col-span-4 flex lg:justify-end">
+            <a href="#contact" class="w-full sm:w-auto text-center bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold px-7 py-4 rounded-2xl shadow-gold-glow transition transform hover:-translate-y-0.5">
+              Schedule a Campus Visit
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 5. ACADEMIC PROGRAMS (B.Sc. NURSING & GNM) ==================== -->
+  <section id="programs" class="py-20 bg-brand-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Heading -->
+      <div class="text-center max-w-3xl mx-auto mb-14" data-aos="fade-up">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-amber-100 text-amber-800 font-bold text-xs uppercase tracking-widest mb-3 border border-amber-300">
+          Academic Programs 2026–27
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-extrabold text-slate-900 mb-4">
+          Choose Your Pathway in <span class="text-brand-crimson">Nursing Excellence</span>
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg">
+          Both programs follow strict regulatory norms set by ONMRC &amp; OUHS, combining classroom mastery with real-world clinical rotations.
+        </p>
+      </div>
+
+      <!-- Two Featured Course Cards -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10">
+        
+        <!-- COURSE 1: B.Sc. Nursing -->
+        <div class="bg-white rounded-3xl border-2 border-brand-crimson/20 hover:border-brand-crimson shadow-premium overflow-hidden flex flex-col justify-between transition-all duration-300 group" data-aos="fade-up" data-aos-delay="100">
+          <div>
+            <!-- Top Colored Header Banner -->
+            <div class="bg-gradient-to-r from-brand-crimson to-brand-red p-7 text-white relative">
+              <div class="flex items-center justify-between gap-4 mb-3">
+                <span class="bg-white/20 backdrop-blur-sm text-white text-xs font-bold uppercase tracking-wider px-3.5 py-1 rounded-full">
+                  Undergraduate Degree
+                </span>
+                <span class="bg-amber-400 text-slate-950 text-xs font-extrabold px-3.5 py-1 rounded-full">
+                  4 Years (8 Semesters)
+                </span>
+              </div>
+              <h3 class="font-serif text-2xl sm:text-3xl font-extrabold">B.Sc. Nursing</h3>
+              <p class="text-red-100 text-sm mt-1">Bachelor of Science in Nursing (Affiliated to OUHS, Odisha)</p>
+            </div>
+
+            <!-- Course Details Body -->
+            <div class="p-7 sm:p-8 space-y-6">
+              <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                A comprehensive 4-year professional degree designed to prepare clinical nurse specialists, educators, researchers, and healthcare administrators with advanced medical knowledge.
+              </p>
+
+              <!-- Key Spec Grid -->
+              <div class="grid grid-cols-2 gap-4 bg-brand-cream p-4 rounded-2xl border border-amber-200/70">
+                <div>
+                  <p class="text-xs font-bold text-slate-400 uppercase">Duration</p>
+                  <p class="text-sm sm:text-base font-extrabold text-slate-900">4 Years Full-Time</p>
+                </div>
+                <div>
+                  <p class="text-xs font-bold text-slate-400 uppercase">Affiliation</p>
+                  <p class="text-sm sm:text-base font-extrabold text-brand-navy">OUHS &amp; ONMRC</p>
+                </div>
+              </div>
+
+              <!-- Eligibility & Highlights -->
+              <div class="space-y-3">
+                <h4 class="font-bold text-slate-900 text-sm uppercase tracking-wider flex items-center gap-2">
+                  <i class="fa-solid fa-clipboard-check text-brand-crimson"></i>
+                  Eligibility &amp; Key Highlights
+                </h4>
+                <ul class="space-y-2.5 text-sm text-slate-700">
+                  <li class="flex items-start gap-2.5">
+                    <i class="fa-solid fa-check text-brand-emerald mt-1"></i>
+                    <span><strong>Eligibility:</strong> 10+2 / Higher Secondary passed with Science (Physics, Chemistry, Biology) &amp; English from a recognized board (minimum 45% aggregate).</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <i class="fa-solid fa-check text-brand-emerald mt-1"></i>
+                    <span><strong>Age Limit:</strong> Minimum 17 years on or before 31st December of the admission year.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <i class="fa-solid fa-check text-brand-emerald mt-1"></i>
+                    <span><strong>Career Scope:</strong> Nursing Officer (AIIMS/Govt. Hospitals), Clinical Instructor, Nurse Manager, International Nursing Opportunities.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Footer Action -->
+          <div class="px-7 sm:px-8 pb-8 pt-2">
+            <button
+              onclick="openAdmissionModal('B.Sc. Nursing')"
+              class="w-full py-4 rounded-2xl bg-brand-crimson hover:bg-red-900 text-white font-bold text-base shadow-md hover:shadow-lg transition flex items-center justify-center gap-2 cursor-pointer"
+            >
+              <span>Apply for B.Sc. Nursing</span>
+              <i class="fa-solid fa-arrow-right text-amber-300"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- COURSE 2: GNM (General Nursing & Midwifery) -->
+        <div class="bg-white rounded-3xl border-2 border-brand-navy/20 hover:border-brand-navy shadow-premium overflow-hidden flex flex-col justify-between transition-all duration-300 group" data-aos="fade-up" data-aos-delay="200">
+          <div>
+            <!-- Top Colored Header Banner -->
+            <div class="bg-gradient-to-r from-brand-navy to-blue-800 p-7 text-white relative">
+              <div class="flex items-center justify-between gap-4 mb-3">
+                <span class="bg-white/20 backdrop-blur-sm text-white text-xs font-bold uppercase tracking-wider px-3.5 py-1 rounded-full">
+                  Professional Diploma
+                </span>
+                <span class="bg-amber-400 text-slate-950 text-xs font-extrabold px-3.5 py-1 rounded-full">
+                  3 Years (Incl. Internship)
+                </span>
+              </div>
+              <h3 class="font-serif text-2xl sm:text-3xl font-extrabold">GNM Nursing</h3>
+              <p class="text-blue-100 text-sm mt-1">General Nursing &amp; Midwifery (Recognised by ONMRC)</p>
+            </div>
+
+            <!-- Course Details Body -->
+            <div class="p-7 sm:p-8 space-y-6">
+              <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                A practice-intensive 3-year clinical program focused on bedside patient care, maternal &amp; child health, emergency nursing, and community healthcare delivery.
+              </p>
+
+              <!-- Key Spec Grid -->
+              <div class="grid grid-cols-2 gap-4 bg-brand-cream p-4 rounded-2xl border border-amber-200/70">
+                <div>
+                  <p class="text-xs font-bold text-slate-400 uppercase">Duration</p>
+                  <p class="text-sm sm:text-base font-extrabold text-slate-900">3 Years Full-Time</p>
+                </div>
+                <div>
+                  <p class="text-xs font-bold text-slate-400 uppercase">Recognition</p>
+                  <p class="text-sm sm:text-base font-extrabold text-brand-crimson">ONMRC, Odisha</p>
+                </div>
+              </div>
+
+              <!-- Eligibility & Highlights -->
+              <div class="space-y-3">
+                <h4 class="font-bold text-slate-900 text-sm uppercase tracking-wider flex items-center gap-2">
+                  <i class="fa-solid fa-clipboard-check text-brand-navy"></i>
+                  Eligibility &amp; Key Highlights
+                </h4>
+                <ul class="space-y-2.5 text-sm text-slate-700">
+                  <li class="flex items-start gap-2.5">
+                    <i class="fa-solid fa-check text-brand-emerald mt-1"></i>
+                    <span><strong>Eligibility:</strong> 10+2 / Higher Secondary passed in Science / Arts / Commerce with English (minimum 40% aggregate as per ONMRC/INC norms).</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <i class="fa-solid fa-check text-brand-emerald mt-1"></i>
+                    <span><strong>Age Limit:</strong> Minimum 17 years on or before 31st December of the admission year.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <i class="fa-solid fa-check text-brand-emerald mt-1"></i>
+                    <span><strong>Career Scope:</strong> Registered Staff Nurse, Midwife, Community Health Nurse, Corporate &amp; Government Hospital Staff, Post-Basic B.Sc. Pathway.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Footer Action -->
+          <div class="px-7 sm:px-8 pb-8 pt-2">
+            <button
+              onclick="openAdmissionModal('GNM (General Nursing & Midwifery)')"
+              class="w-full py-4 rounded-2xl bg-brand-navy hover:bg-blue-950 text-white font-bold text-base shadow-md hover:shadow-lg transition flex items-center justify-center gap-2 cursor-pointer"
+            >
+              <span>Apply for GNM Program</span>
+              <i class="fa-solid fa-arrow-right text-amber-300"></i>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. CLINICAL TRAINING & CAMPUS FACILITIES ==================== -->
+  <section id="facilities" class="py-20 bg-white border-t border-amber-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6" data-aos="fade-up">
+        <div class="max-w-2xl">
+          <span class="inline-block px-4 py-1.5 rounded-full bg-blue-50 text-brand-navy font-bold text-xs uppercase tracking-widest mb-3 border border-blue-200">
+            Infrastructure &amp; Clinical Exposure
+          </span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-extrabold text-slate-900">
+            World-Class Labs &amp; <span class="text-brand-crimson">Hospital Training</span>
+          </h2>
+        </div>
+        <p class="text-slate-600 max-w-md text-sm sm:text-base">
+          Every student practices essential clinical procedures in specialized simulation labs before stepping into real hospital wards.
+        </p>
+      </div>
+
+      <!-- 6 Facility Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+        
+        <!-- Lab 1 -->
+        <div class="group rounded-3xl bg-brand-cream border border-amber-200/70 p-7 hover:bg-white hover:shadow-premium transition-all duration-300" data-aos="fade-up" data-aos-delay="50">
+          <div class="w-13 h-13 w-14 h-14 rounded-2xl bg-red-100 text-brand-crimson flex items-center justify-center text-2xl mb-5 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-bed-pulse"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-slate-900 mb-2">Nursing Foundation Lab</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Equipped with life-like anatomical manikins, hospital beds, CPR trainers, and bedside care equipment for mastering core nursing skills.
+          </p>
+        </div>
+
+        <!-- Lab 2 -->
+        <div class="group rounded-3xl bg-brand-cream border border-amber-200/70 p-7 hover:bg-white hover:shadow-premium transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+          <div class="w-14 h-14 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center text-2xl mb-5 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-microscope"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-slate-900 mb-2">Anatomy &amp; Physiology Lab</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Detailed 3D human skeletal models, organ specimens, microscopes, and histological charts for deep biomedical understanding.
+          </p>
+        </div>
+
+        <!-- Lab 3 -->
+        <div class="group rounded-3xl bg-brand-cream border border-amber-200/70 p-7 hover:bg-white hover:shadow-premium transition-all duration-300" data-aos="fade-up" data-aos-delay="150">
+          <div class="w-14 h-14 rounded-2xl bg-blue-100 text-brand-navy flex items-center justify-center text-2xl mb-5 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-baby"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-slate-900 mb-2">Maternal &amp; Child Health Lab</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Dedicated obstetric and pediatric simulation models preparing students for safe midwifery, neonatal care, and child nursing.
+          </p>
+        </div>
+
+        <!-- Lab 4 -->
+        <div class="group rounded-3xl bg-brand-cream border border-amber-200/70 p-7 hover:bg-white hover:shadow-premium transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+          <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-brand-emerald flex items-center justify-center text-2xl mb-5 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-hospital"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-slate-900 mb-2">Multi-Specialty Clinicals</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Structured clinical rotations across leading government and multi-specialty hospitals in Bhubaneswar for hands-on patient care.
+          </p>
+        </div>
+
+        <!-- Lab 5 -->
+        <div class="group rounded-3xl bg-brand-cream border border-amber-200/70 p-7 hover:bg-white hover:shadow-premium transition-all duration-300" data-aos="fade-up" data-aos-delay="250">
+          <div class="w-14 h-14 rounded-2xl bg-purple-100 text-purple-800 flex items-center justify-center text-2xl mb-5 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-book-open-reader"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-slate-900 mb-2">Digital &amp; Medical Library</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Rich collection of latest nursing textbooks, national &amp; international medical journals, reference volumes, and e-learning access.
+          </p>
+        </div>
+
+        <!-- Lab 6 -->
+        <div class="group rounded-3xl bg-brand-cream border border-amber-200/70 p-7 hover:bg-white hover:shadow-premium transition-all duration-300" data-aos="fade-up" data-aos-delay="300">
+          <div class="w-14 h-14 rounded-2xl bg-orange-100 text-orange-700 flex items-center justify-center text-2xl mb-5 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-shield-heart"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-slate-900 mb-2">Safe Hostel &amp; Transport</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Hygienic, secure residential hostel accommodation with nutritious dining and dedicated college buses for clinical hospital visits.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. ADMISSION PROCESS & INTERACTIVE INQUIRY FORM ==================== -->
+  <section id="admissions" class="py-20 bg-gradient-to-b from-brand-cream to-amber-50/60 border-t border-amber-200/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        
+        <!-- Left Column: Admission Roadmap -->
+        <div class="lg:col-span-6 space-y-8" data-aos="fade-right">
+          <div>
+            <span class="inline-block px-4 py-1.5 rounded-full bg-red-100 text-brand-crimson font-bold text-xs uppercase tracking-widest mb-3">
+              Admissions 2026–27
+            </span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-extrabold text-slate-900 mb-4">
+              Simple 4-Step <span class="text-brand-crimson">Admission Process</span>
+            </h2>
+            <p class="text-slate-600 text-base leading-relaxed">
+              Begin your journey at Gayatri Nursing College, Bhubaneswar. Our admission counselors guide students and parents through every step smoothly.
+            </p>
+          </div>
+
+          <!-- Vertical Steps -->
+          <div class="space-y-5">
+            <div class="flex items-start gap-4 bg-white p-5 rounded-2xl shadow-sm border border-amber-200/70">
+              <div class="w-10 h-10 rounded-xl bg-brand-crimson text-white font-extrabold flex items-center justify-center shrink-0">
+                1
+              </div>
+              <div>
+                <h4 class="font-bold text-slate-900 text-base">Submit Inquiry / Application Form</h4>
+                <p class="text-sm text-slate-600 mt-1">Fill out the online admission inquiry form or visit our campus at Sudhasadangi, Brahmansuanlo, Bhubaneswar.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 bg-white p-5 rounded-2xl shadow-sm border border-amber-200/70">
+              <div class="w-10 h-10 rounded-xl bg-amber-500 text-slate-950 font-extrabold flex items-center justify-center shrink-0">
+                2
+              </div>
+              <div>
+                <h4 class="font-bold text-slate-900 text-base">Academic Counseling &amp; Eligibility Check</h4>
+                <p class="text-sm text-slate-600 mt-1">Speak directly with our admission desk (9437061807 / 7752017538) to verify 10+2 marks &amp; course suitability.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 bg-white p-5 rounded-2xl shadow-sm border border-amber-200/70">
+              <div class="w-10 h-10 rounded-xl bg-brand-navy text-white font-extrabold flex items-center justify-center shrink-0">
+                3
+              </div>
+              <div>
+                <h4 class="font-bold text-slate-900 text-base">Document Verification</h4>
+                <p class="text-sm text-slate-600 mt-1">Submit 10th &amp; 12th mark sheets, CLC/Transfer Certificate, Aadhar Card, and passport-size photographs.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 bg-white p-5 rounded-2xl shadow-sm border border-amber-200/70">
+              <div class="w-10 h-10 rounded-xl bg-brand-emerald text-white font-extrabold flex items-center justify-center shrink-0">
+                4
+              </div>
+              <div>
+                <h4 class="font-bold text-slate-900 text-base">Seat Confirmation &amp; Orientation</h4>
+                <p class="text-sm text-slate-600 mt-1">Complete enrollment formalities under OUHS / ONMRC norms and join the induction program.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Admission Inquiry Card -->
+        <div class="lg:col-span-6" data-aos="fade-left">
+          <div class="bg-white rounded-3xl shadow-premium border-2 border-amber-200 p-7 sm:p-10 relative overflow-hidden">
+            <div class="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-brand-crimson via-amber-500 to-brand-navy"></div>
+            
+            <div class="mb-6">
+              <h3 class="font-serif text-2xl sm:text-3xl font-extrabold text-slate-900">
+                Request Admission Call Back
+              </h3>
+              <p class="text-sm text-slate-600 mt-1">
+                Have questions about fees, hostel, or eligibility? Fill this out for an instant response from our Bhubaneswar admission cell.
+              </p>
+            </div>
+
+            <!-- Interactive Form -->
+            <form id="inline-admission-form" class="space-y-4">
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Student Full Name *</label>
+                <input
+                  type="text"
+                  id="studentName"
+                  required
+                  placeholder="Enter full name"
+                  class="w-full px-4 py-3.5 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-crimson focus:bg-white focus:ring-2 focus:ring-red-100 outline-none transition text-sm"
+                />
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Mobile / WhatsApp Number *</label>
+                  <input
+                    type="tel"
+                    id="studentPhone"
+                    required
+                    pattern="[0-9+\s-]{10,15}"
+                    placeholder="e.g. 9876543210"
+                    class="w-full px-4 py-3.5 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-crimson focus:bg-white focus:ring-2 focus:ring-red-100 outline-none transition text-sm"
+                  />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Email Address</label>
+                  <input
+                    type="email"
+                    id="studentEmail"
+                    placeholder="student@example.com"
+                    class="w-full px-4 py-3.5 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-crimson focus:bg-white focus:ring-2 focus:ring-red-100 outline-none transition text-sm"
+                  />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Select Course *</label>
+                  <select
+                    id="studentCourse"
+                    required
+                    class="w-full px-4 py-3.5 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-crimson focus:bg-white focus:ring-2 focus:ring-red-100 outline-none transition text-sm font-semibold text-slate-800"
+                  >
+                    <option value="B.Sc. Nursing">B.Sc. Nursing (4 Years)</option>
+                    <option value="GNM (General Nursing & Midwifery)">GNM (3 Years)</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">10+2 Stream *</label>
+                  <select
+                    id="studentStream"
+                    required
+                    class="w-full px-4 py-3.5 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-crimson focus:bg-white focus:ring-2 focus:ring-red-100 outline-none transition text-sm font-semibold text-slate-800"
+                  >
+                    <option value="Science (PCB)">10+2 Science (PCB)</option>
+                    <option value="Science (PCM)">10+2 Science (PCM)</option>
+                    <option value="Arts / Commerce">10+2 Arts / Commerce (For GNM)</option>
+                    <option value="Appearing">10+2 Appearing</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">City / District or Query</label>
+                <textarea
+                  id="studentMessage"
+                  rows="2"
+                  placeholder="Enter your district or any question about hostel/fees..."
+                  class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-crimson focus:bg-white focus:ring-2 focus:ring-red-100 outline-none transition text-sm"
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="w-full py-4 rounded-2xl bg-gradient-to-r from-brand-crimson to-brand-red hover:from-red-900 hover:to-brand-crimson text-white font-bold text-base shadow-crimson-glow transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer"
+              >
+                <i class="fa-solid fa-paper-plane text-amber-300"></i>
+                <span>Submit Admission Inquiry</span>
+              </button>
+            </form>
+
+            <!-- Confirmation Message Box (Hidden by default) -->
+            <div id="form-success-box" class="hidden mt-6 p-5 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900 space-y-3">
+              <div class="flex items-start gap-3">
+                <i class="fa-solid fa-circle-check text-brand-emerald text-2xl mt-0.5"></i>
+                <div>
+                  <h4 class="font-bold text-base">Inquiry Registered Successfully!</h4>
+                  <p id="success-details" class="text-sm text-emerald-800 mt-1"></p>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-2 pt-2">
+                <a id="whatsapp-direct-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition">
+                  <i class="fa-brands fa-whatsapp text-base"></i> Send via WhatsApp Now
+                </a>
+                <a id="email-direct-link" href="#" class="inline-flex items-center gap-2 bg-brand-navy hover:bg-blue-900 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition">
+                  <i class="fa-solid fa-envelope"></i> Send via Email
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 8. CONTACT, LOCATION & CAMPUS MAP ==================== -->
+  <section id="contact" class="py-20 bg-white border-t border-amber-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14" data-aos="fade-up">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-amber-100 text-amber-800 font-bold text-xs uppercase tracking-widest mb-3">
+          Get In Touch
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-extrabold text-slate-900 mb-3">
+          Visit <span class="text-brand-crimson">Gayatri Nursing College</span>
+        </h2>
+        <p class="text-slate-600 text-base">
+          Reach out to our administrative &amp; admission office in Bhubaneswar for counseling, campus tours, and prospectus details.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        
+        <!-- Contact Info Cards -->
+        <div class="lg:col-span-5 flex flex-col justify-between space-y-5" data-aos="fade-right">
+          
+          <!-- Campus Address -->
+          <div class="bg-brand-cream p-6 rounded-3xl border border-amber-200/80 flex items-start gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-brand-crimson text-white flex items-center justify-center text-xl shrink-0">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div>
+              <h3 class="font-serif font-bold text-lg text-slate-900">Campus Address</h3>
+              <p class="text-slate-700 text-sm sm:text-base mt-1 leading-relaxed font-medium">
+                GAYATRI NURSING COLLEGE<br />
+                At-Sudhasadangi, Brahmansuanlo,<br />
+                Bhubaneswar, Pin - 752102, Odisha
+              </p>
+            </div>
+          </div>
+
+          <!-- Phone Helplines -->
+          <div class="bg-brand-cream p-6 rounded-3xl border border-amber-200/80 flex items-start gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-amber-500 text-slate-950 flex items-center justify-center text-xl shrink-0">
+              <i class="fa-solid fa-phone-volume"></i>
+            </div>
+            <div>
+              <h3 class="font-serif font-bold text-lg text-slate-900">Admission Helplines</h3>
+              <p class="text-xs text-slate-500 mb-2">Mon – Sat: 9:00 AM to 6:00 PM</p>
+              <div class="flex flex-col space-y-1.5">
+                <a href="tel:+919437061807" class="text-brand-navy hover:text-brand-crimson font-extrabold text-base transition">
+                  +91 9437061807
+                </a>
+                <a href="tel:+917752017538" class="text-brand-navy hover:text-brand-crimson font-extrabold text-base transition">
+                  +91 7752017538
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Official Email -->
+          <div class="bg-brand-cream p-6 rounded-3xl border border-amber-200/80 flex items-start gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-brand-navy text-white flex items-center justify-center text-xl shrink-0">
+              <i class="fa-solid fa-envelope-open-text"></i>
+            </div>
+            <div class="min-w-0 flex-1">
+              <h3 class="font-serif font-bold text-lg text-slate-900">Official Email</h3>
+              <p class="text-xs text-slate-500 mb-1.5">For academic &amp; admission inquiries</p>
+              <div class="flex flex-wrap items-center gap-2">
+                <a href="mailto:gscbbsr07@gmail.com" class="text-brand-crimson hover:underline font-bold text-base break-all">
+                  gscbbsr07@gmail.com
+                </a>
+                <button
+                  onclick="copyEmailToClipboard()"
+                  class="text-xs bg-white hover:bg-amber-100 text-slate-700 border border-slate-200 px-2.5 py-1 rounded-lg font-semibold transition cursor-pointer"
+                  title="Copy Email"
+                >
+                  <i class="fa-regular fa-copy mr-1"></i><span id="copy-label">Copy</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <form id="contact-inquiry-form" class="bg-white p-6 rounded-3xl border border-amber-200 shadow-premium space-y-4">
+            <div>
+              <h3 class="font-serif font-bold text-xl text-slate-900">Send an Inquiry</h3>
+              <p class="text-sm text-slate-600 mt-1">Share your question and our admission team will get back to you.</p>
+            </div>
+            <div>
+              <label for="contactName" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Your Name *</label>
+              <input id="contactName" name="name" type="text" required placeholder="Enter your name" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-crimson focus:bg-white focus:ring-2 focus:ring-red-100 outline-none transition text-sm" />
+            </div>
+            <div>
+              <label for="contactPhone" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Phone / WhatsApp Number *</label>
+              <input id="contactPhone" name="phone" type="tel" required pattern="[0-9+\s-]{10,15}" placeholder="e.g. 9876543210" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-crimson focus:bg-white focus:ring-2 focus:ring-red-100 outline-none transition text-sm" />
+            </div>
+            <div>
+              <label for="contactEmail" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Email Address</label>
+              <input id="contactEmail" name="email" type="email" placeholder="you@example.com" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-crimson focus:bg-white focus:ring-2 focus:ring-red-100 outline-none transition text-sm" />
+            </div>
+            <div>
+              <label for="contactMessage" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Your Question *</label>
+              <textarea id="contactMessage" name="message" rows="3" required placeholder="How can we help you?" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-crimson focus:bg-white focus:ring-2 focus:ring-red-100 outline-none transition text-sm"></textarea>
+            </div>
+            <button type="submit" class="w-full py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold transition flex items-center justify-center gap-2">
+              <i class="fa-brands fa-whatsapp text-lg"></i>
+              <span>Send Inquiry on WhatsApp</span>
+            </button>
+          </form>
+
+        </div>
+
+        <!-- Embedded Google Map (Bhubaneswar / Brahmansuanlo Area) -->
+        <div class="lg:col-span-7" data-aos="fade-left">
+          <div class="h-full min-h-[360px] rounded-3xl overflow-hidden border-2 border-amber-200 shadow-premium relative bg-slate-100">
+            <iframe
+              title="Gayatri Nursing College Location - Brahmansuanlo, Bhubaneswar"
+              src="https://maps.google.com/maps?q=Brahmansuanlo,%20Bhubaneswar,%20Odisha%20752102&t=&z=13&ie=UTF8&iwloc=&output=embed"
+              class="w-full h-full min-h-[360px] border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+            <a
+              href="https://maps.google.com/?q=Brahmansuanlo,+Bhubaneswar,+Odisha+752102"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="absolute bottom-4 right-4 bg-brand-navy hover:bg-blue-950 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow-lg flex items-center gap-2 transition"
+            >
+              <i class="fa-solid fa-diamond-turn-right text-amber-300"></i>
+              <span>Open in Google Maps</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 9. FOOTER ==================== -->
+  <footer class="bg-brand-darkNavy text-slate-300 pt-16 pb-8 border-t-4 border-amber-500">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-slate-800">
+        
+        <!-- Brand Column -->
+        <div class="lg:col-span-5 space-y-4">
+          <div class="flex items-center gap-3.5">
+            <div class="emblem-ring rounded-full shrink-0">
+              <div class="w-14 h-14 rounded-full bg-white overflow-hidden">
+                <img
+                  src="image_90b23e.jpg"
+                  alt="Gayatri Nursing College Logo"
+                  class="w-full h-full object-cover rounded-full"
+                  onerror="this.onerror=null; this.src='https://placehold.co/100x100/991B1B/FEF3C7?text=GNC';"
+                />
+              </div>
+            </div>
+            <div>
+              <h3 class="font-serif font-extrabold text-xl text-white">GAYATRI NURSING COLLEGE</h3>
+              <p class="text-xs font-bold uppercase tracking-wider text-amber-400">Bhubaneswar, Odisha</p>
+            </div>
+          </div>
+
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Recognised by <strong class="text-white">ONMRC</strong> &amp; Affiliated to <strong class="text-white">OUHS, Odisha</strong>. Dedicated to imparting holistic nursing education anchored in our sacred motto: <em class="text-amber-300">“Sikhya • Prasikhyan • Sadhna”</em>.
+          </p>
+
+          <div class="pt-1 flex items-center gap-3">
+            <a href="tel:+919437061807" class="w-10 h-10 rounded-xl bg-slate-800 hover:bg-brand-crimson text-white flex items-center justify-center transition" aria-label="Call College">
+              <i class="fa-solid fa-phone"></i>
+            </a>
+            <a href="https://wa.me/919437061807" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-xl bg-slate-800 hover:bg-emerald-600 text-white flex items-center justify-center transition" aria-label="WhatsApp College">
+              <i class="fa-brands fa-whatsapp text-lg"></i>
+            </a>
+            <a href="mailto:gscbbsr07@gmail.com" class="w-10 h-10 rounded-xl bg-slate-800 hover:bg-amber-500 hover:text-slate-950 text-white flex items-center justify-center transition" aria-label="Email College">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="lg:col-span-3 space-y-3">
+          <h4 class="font-serif font-bold text-white text-lg">Quick Navigation</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#home" class="hover:text-amber-400 transition">Home</a></li>
+            <li><a href="#about" class="hover:text-amber-400 transition">About &amp; Motto</a></li>
+            <li><a href="#programs" class="hover:text-amber-400 transition">B.Sc. Nursing (4 Years)</a></li>
+            <li><a href="#programs" class="hover:text-amber-400 transition">GNM Nursing (3 Years)</a></li>
+            <li><a href="#facilities" class="hover:text-amber-400 transition">Clinical &amp; Lab Facilities</a></li>
+            <li><a href="#admissions" class="hover:text-amber-400 transition">Admission Inquiry</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Details -->
+        <div class="lg:col-span-4 space-y-3">
+          <h4 class="font-serif font-bold text-white text-lg">Contact Details</h4>
+          <ul class="space-y-3 text-sm text-slate-300">
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-location-dot text-amber-400 mt-1"></i>
+              <span>At-Sudhasadangi, Brahmansuanlo, Bhubaneswar, Pin-752102, Odisha</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fa-solid fa-phone text-amber-400"></i>
+              <span>
+                <a href="tel:+919437061807" class="hover:text-white">9437061807</a> / 
+                <a href="tel:+917752017538" class="hover:text-white">7752017538</a>
+              </span>
+            </li>
+            <li class="flex items-center gap-3">
+              <i class="fa-solid fa-envelope text-amber-400"></i>
+              <a href="mailto:gscbbsr07@gmail.com" class="hover:text-white">gscbbsr07@gmail.com</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Copyright Bottom Bar -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>© 2026 Gayatri Nursing College, Bhubaneswar. All Rights Reserved.</p>
+        <p class="text-amber-400/90 font-semibold">Sikhya • Prasikhyan • Sadhna</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING WHATSAPP & CALL WIDGET ==================== -->
+  <div class="fixed bottom-5 right-5 z-40 flex flex-col gap-3">
+    <a
+      href="https://wa.me/919437061807?text=Hello%20Gayatri%20Nursing%20College%20Bhubaneswar,%20I%20would%20like%20to%20enquire%20about%20Nursing%20admissions."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat on WhatsApp"
+      class="w-13 h-13 w-14 h-14 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white shadow-xl flex items-center justify-center text-2xl transition-transform hover:scale-110"
+      title="WhatsApp Admission Desk"
+    >
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- ==================== QUICK ADMISSION MODAL ==================== -->
+  <div id="admission-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/70 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border-2 border-amber-300 relative animate-[fadeIn_0.25s_ease-out]">
+      <button
+        onclick="closeAdmissionModal()"
+        aria-label="Close Modal"
+        class="absolute top-4 right-4 w-10 h-10 rounded-full bg-slate-100 hover:bg-red-100 text-slate-600 hover:text-brand-crimson flex items-center justify-center transition cursor-pointer"
+      >
+        <i class="fa-solid fa-xmark text-lg"></i>
+      </button>
+
+      <div class="flex items-center gap-3 mb-5">
+        <img
+          src="image_90b23e.jpg"
+          alt="Logo"
+          class="w-12 h-12 rounded-full border border-amber-300 object-cover"
+          onerror="this.style.display='none'"
+        />
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-brand-crimson">2026–27 Session</span>
+          <h3 class="font-serif text-xl sm:text-2xl font-extrabold text-slate-900">Quick Admission Application</h3>
+        </div>
+      </div>
+
+      <form id="modal-admission-form" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Applicant Name *</label>
+          <input type="text" id="modalName" required placeholder="Full Name" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-crimson outline-none text-sm" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Phone / WhatsApp Number *</label>
+          <input type="tel" id="modalPhone" required placeholder="10-digit Mobile Number" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-crimson outline-none text-sm" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Course Interested In *</label>
+          <select id="modalCourse" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-crimson outline-none text-sm font-bold text-brand-navy">
+            <option value="B.Sc. Nursing">B.Sc. Nursing (4 Years Degree)</option>
+            <option value="GNM (General Nursing & Midwifery)">GNM (3 Years Diploma)</option>
+          </select>
+        </div>
+
+        <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-brand-crimson to-brand-red text-white font-bold shadow-crimson-glow hover:opacity-95 transition cursor-pointer">
+          Proceed to Connect with Admission Desk
+        </button>
+      </form>
+
+      <div class="mt-5 pt-4 border-t border-slate-100 text-center text-xs text-slate-500">
+        Or call directly: <a href="tel:+919437061807" class="font-bold text-brand-navy">9437061807</a> / <a href="tel:+917752017538" class="font-bold text-brand-navy">7752017538</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SCRIPTS (AOS + INTERACTIVE LOGIC) ==================== -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    // Initialize Animate On Scroll (AOS)
+    document.addEventListener('DOMContentLoaded', function () {
+      AOS.init({
+        once: true,
+        offset: 60,
+        duration: 750,
+        easing: 'ease-out-cubic',
+      });
+    });
+
+    // Mobile Navigation Drawer Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIcon = document.getElementById('menu-icon');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      if (isHidden) {
+        mobileMenu.classList.remove('hidden');
+        menuIcon.classList.remove('fa-bars');
+        menuIcon.classList.add('fa-xmark');
+      } else {
+        mobileMenu.classList.add('hidden');
+        menuIcon.classList.remove('fa-xmark');
+        menuIcon.classList.add('fa-bars');
+      }
+    });
+
+    // Close mobile drawer when any link is clicked
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuIcon.classList.remove('fa-xmark');
+        menuIcon.classList.add('fa-bars');
+      });
+    });
+
+    // Admission Modal Controls
+    const admissionModal = document.getElementById('admission-modal');
+    const modalCourseSelect = document.getElementById('modalCourse');
+
+    function openAdmissionModal(selectedCourse) {
+      if (selectedCourse) {
+        modalCourseSelect.value = selectedCourse;
+      }
+      admissionModal.classList.remove('hidden');
+      admissionModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeAdmissionModal() {
+      admissionModal.classList.add('hidden');
+      admissionModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    // Close modal on backdrop click
+    admissionModal.addEventListener('click', (e) => {
+      if (e.target === admissionModal) {
+        closeAdmissionModal();
+      }
+    });
+
+    // Send admission applications directly to the WhatsApp admission desk.
+    document.getElementById('modal-admission-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const name = document.getElementById('modalName').value.trim();
+      const phone = document.getElementById('modalPhone').value.trim();
+      const course = document.getElementById('modalCourse').value;
+      const message = [
+        'Hello Gayatri Nursing College Bhubaneswar,',
+        'New Admission Application',
+        `Name: ${name}`,
+        `Phone: ${phone}`,
+        `Course: ${course}`,
+      ].join('\n');
+      closeAdmissionModal();
+      window.open(createWhatsAppUrl(message), '_blank', 'noopener,noreferrer');
+    });
+
+    // Send contact inquiries directly to WhatsApp.
+    document.getElementById('contact-inquiry-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const name = document.getElementById('contactName').value.trim();
+      const phone = document.getElementById('contactPhone').value.trim();
+      const email = document.getElementById('contactEmail').value.trim();
+      const inquiry = document.getElementById('contactMessage').value.trim();
+      const message = [
+        'Hello Gayatri Nursing College Bhubaneswar,',
+        'New Contact Inquiry',
+        `Name: ${name}`,
+        `Phone: ${phone}`,
+        ...(email ? [`Email: ${email}`] : []),
+        `Message: ${inquiry}`,
+      ].join('\n');
+
+      window.open(createWhatsAppUrl(message), '_blank', 'noopener,noreferrer');
+    });
+
+    function createWhatsAppUrl(message) {
+      return `https://wa.me/919437061807?text=${encodeURIComponent(message)}`;
+    }
+
+    // Handle Inline Admission Form Submission
+    document.getElementById('inline-admission-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const name = document.getElementById('studentName').value.trim();
+      const phone = document.getElementById('studentPhone').value.trim();
+      const course = document.getElementById('studentCourse').value;
+      const stream = document.getElementById('studentStream').value;
+      const message = document.getElementById('studentMessage').value.trim();
+
+      showInquiryConfirmation(name, phone, course, stream, message);
+    });
+
+    function showInquiryConfirmation(name, phone, course, stream, message) {
+      const successBox = document.getElementById('form-success-box');
+      const successDetails = document.getElementById('success-details');
+      const whatsappLink = document.getElementById('whatsapp-direct-link');
+      const emailLink = document.getElementById('email-direct-link');
+
+      successDetails.innerHTML = `Thank you, <strong>${name}</strong>! Your inquiry for <strong>${course}</strong> (${stream}) has been recorded. Our counselor will reach out to <strong>${phone}</strong> shortly.`;
+
+      const formattedText = `Hello Gayatri Nursing College Bhubaneswar,%0A*New Admission Inquiry*%0A• Name: ${encodeURIComponent(name)}%0A• Phone: ${encodeURIComponent(phone)}%0A• Course: ${encodeURIComponent(course)}%0A• Stream: ${encodeURIComponent(stream)}${message ? '%0A• Note: ' + encodeURIComponent(message) : ''}`;
+
+      whatsappLink.href = `https://wa.me/919437061807?text=${formattedText}`;
+      emailLink.href = `mailto:gscbbsr07@gmail.com?subject=${encodeURIComponent('Admission Inquiry - ' + course + ' - ' + name)}&body=${formattedText}`;
+
+      successBox.classList.remove('hidden');
+      successBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    // Copy Official Email Helper (Using reliable textarea fallback for iFrames)
+    function copyEmailToClipboard() {
+      const emailText = 'gscbbsr07@gmail.com';
+      const tempInput = document.createElement('textarea');
+      tempInput.value = emailText;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+
+      const label = document.getElementById('copy-label');
+      label.textContent = 'Copied!';
+      setTimeout(() => {
+        label.textContent = 'Copy';
+      }, 2000);
+    }
+  </script>
+</body>
+</html>
